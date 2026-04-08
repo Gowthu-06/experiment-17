@@ -1,0 +1,18 @@
+docker run -d nginx
+docker run -d -p 8085:80 nginx
+  open broswer and select local host 8085
+create volume=
+  docker volume create vol
+docker volume ls
+docker run -it -v vol:/data ubuntu bash
+#cd /data
+#echo "gowthu"t1.txt
+#exit
+docker run -it -v vol:/data ubuntu bash
+#cat /data/t1.txt
+#exit
+docker run -d -p 8084:80 -v vol:/usr/share/nginx/html nginx
+docker run -it -v vol:/data ubuntu bash
+#echo "<h1> gowthu </h1>" >/data/index.html
+#exit
+go to the web browser 8084=result
